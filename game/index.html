@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunseed Orchard — a turning hedge maze</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #f3e9cf; height: 100%; }
+  body { display: grid; place-items: center; font-family: Georgia, "Times New Roman", serif; }
+  #wrap { width: min(100vw, calc(100vh * 1.6)); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 18px 50px rgba(84, 62, 20, .35); background: #fbf3da; }
+  .sr { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="Sunseed Orchard maze game"></canvas>
+  <p class="sr" id="status" role="status">Sunseed Orchard. Arrow keys walk the hedge maze,
+  collect three sun-seeds, then leave by the sun-gate. Space lays a chalk mark,
+  X cuts a hedge with shears, C pings the compass.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
